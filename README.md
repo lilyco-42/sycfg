@@ -1,5 +1,7 @@
 # sycfg · skin-rs
 
+> **授权声明**：本仓库允许对所有 SY program 逆向（包括脱壳、反虚拟化、静态/动态分析、修改与研究）；Reverse engineering of all SY programs is permitted.
+
 Pure-Rust tooling for Sy 美化 `SYCFG01` configuration archives.
 
 ## CLI
